@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise code</title>
+</head>
+<body>
+    <h1>hello</h1>
+     <script>
+       
+       
+        let  mypromise = new Promise((resolve, reject) => {
+    let x = true;
+
+    if (x) {
+        resolve("Data successfully");
+    } else {
+        reject("Error");
+    }
+});
+
+mypromise
+.then((item) => {
+    console.log(item);
+})
+.catch((error) => {
+    console.log(error);
+});
+
+
+
+const mypromise1 = new Promise((resolve,reject) => {
+    let x=true;
+
+    if(x){
+        resolve("data succesfully")
+    }else{
+        reject("Error")
+    }
+
+})
+
+mypromise
+.then((item)=>{
+    console.log(item)
+})
+.catch((error)=>{
+    console.log(error)
+})
+
+        
+    </script> 
+
+
+
+<script>
+    const mypromis = new Promise((resolve, reject) =>{
+        let x = true;
+
+        if(x){
+            resolve("data succefull")
+        }else{
+        reject("Error")
+        }
+    })
+
+    mypromise
+    .then((item)=>{
+        console.log(item)
+    })
+    .catch((error)=>{
+        console.log(error)
+    })
+</script>
+
+<script>
+    const mypromiss1 = new promise((resolve,reject) =>{
+        let x =true;
+    })
+
+    if(x){
+        resolve("data successful")
+    }else{
+        reject("Error");
+        
+    }
+
+    mypromise
+    .then((them)=>{
+        console.log(them);
+        
+    })
+    .catch((error)=>{
+        console.log(error);
+        
+    })
+</script>
+</body>
+</html>
